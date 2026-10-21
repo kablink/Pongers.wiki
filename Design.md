@@ -1,9 +1,19 @@
 # Design
 ## User Stories & Acceptance
-<!-- paste content from docs/design/user-stories.md -->
+user stories enter here pls
+- **lets play socken hockem!!!!!!!!!**
+- **User Story 1:**
+  - Given a game loads in and the 3 second countdown ends, when the user uses the controls, the player on the screen moves around.
+
 ## Architecture & Components
-<!-- paste content from docs/design/architecture.md -->
+We will be using **gdscript** and the **Godot Game Engine** for our project.
+
 ## Data & Content
-<!-- paste content from docs/design/data-content.md -->
+Collection of Data and Content will be here for the Game
+
 ## Risks & Constraints
-<!-- paste content from docs/design/risks-constraints.md -->
+**Context**
+- This document will help to describe to risks discovered during our project and constraints as well.
+**Content**
+- Challenges
+  - Solutions
